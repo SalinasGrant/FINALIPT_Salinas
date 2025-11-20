@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Operations Version="1.0" xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+  <Operation Name="Rename Refactor" Key="49e7c8a0-cbaa-4358-862e-9c7ba59cebcc" ChangeDateTime="10/24/2025 17:06:50">
+    <Property Name="ElementName" Value="[dbo].[Table1].[Id]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Table1]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="carID" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="d5ed3347-5abb-4100-8d63-a661bbf7262b" ChangeDateTime="10/24/2025 17:08:27">
+    <Property Name="ElementName" Value="[dbo].[Table1].[carmodel]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Table1]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="car_model" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="d29c730d-d4bc-419d-9016-6e66eb721205" ChangeDateTime="10/24/2025 17:08:30">
+    <Property Name="ElementName" Value="[dbo].[Table1].[phonenumber]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Table1]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="phone_number" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="d3f2508e-a43b-4e0a-9de6-38b1016a0145" ChangeDateTime="10/24/2025 17:08:33">
+    <Property Name="ElementName" Value="[dbo].[Table1].[ownersname]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Table1]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="owners_name" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="bbe246c2-5941-4aeb-ba2b-25d40470ed8b" ChangeDateTime="10/24/2025 17:08:35">
+    <Property Name="ElementName" Value="[dbo].[Table1].[carID]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Table1]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="car_ID" />
+  </Operation>
+</Operations>
